@@ -1,6 +1,7 @@
 # dsh-ai-studio
 
 [![check](https://github.com/mjw0531/dsh-ai-studio/actions/workflows/check.yml/badge.svg)](https://github.com/mjw0531/dsh-ai-studio/actions/workflows/check.yml)
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/mjw0531/dsh-ai-studio)
 
 把 DeepSeek Harness 的「一个对话框」变成一间有仪表盘、角色、任务、会议室、验收和合并治理的 AI 工作室。
 
@@ -131,7 +132,7 @@ pnpm check
 
 ### 表单留空报「必须是字符串」
 
-升级到 v3.20.5 或更新版本。旧版本对可选字段的 `null` 处理有 bug。
+升级到 v3.20.6 或更新版本。旧版本对可选字段的 `null` 处理有 bug。
 
 ### 阶段门禁过不去
 
